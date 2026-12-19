@@ -1,11 +1,7 @@
-Data = [10,20,30,40]
-print(Data)
+Data = [10,20,30,40,50]
 
-Data [0] = 11
-Data [1] = 21
-
-Data.append(50)
-
-
-print(Data)
-
+print(Data[0])
+print(Data[1])
+print(Data[2])
+print(Data[3])
+print(Data[4])
