@@ -1,9 +1,6 @@
 def CheckEven(No):
-    if(No % 2 == 0):
-        return True
-    else:
-        return False
-
+    return(No % 2 == 0)
+        
 Result = CheckEven(11)
 
 if(Result == True):
@@ -11,4 +8,3 @@ if(Result == True):
 
 else:
     print("It is Odd Number")
-    
