@@ -5,7 +5,7 @@ Increment = lambda No : No+1
 Addition = lambda A,B : A+B
 
 def main():
-    Data = [1,2,3,4,5,6]
+    Data = [1,2,3,4,5,6,7,8]
 
     print("Input data : ", Data)
 
