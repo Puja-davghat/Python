@@ -7,11 +7,8 @@ def Reverse(iNo):
        iDigit = iNo % 10
        iRev = (iRev *10) +iDigit
        iNo = iNo // 10
-
-    if iNo == iRev:
-       return True
-    else:
-       return False
+       
+    return iRev
         
     
 
@@ -21,12 +18,7 @@ def main():
 
     result = Reverse(iValue)
 
-    if result == True:
-       print("It is Palindrome.") 
-    else:
-       print("It is Not Palindrome.") 
-       
-       
+    print(result) 
 
 if __name__ == "__main__":
  main()
