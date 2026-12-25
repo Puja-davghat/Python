@@ -1,10 +1,11 @@
 def ChkPrime(iNo):
-    for i in range(2,(iNo//2)):
+    for i in range(2,(iNo//2)+1):
         if iNo % i == 0 :
-            return False
-        else:
-         return True
-
+          return False    
+            
+    return True
+          
+             
 def main():
     iValue = int(input("Enter the number:"))
 
