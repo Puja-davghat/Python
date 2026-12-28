@@ -1,6 +1,6 @@
 
 def Addition(No1,No2):
-      Result =0   #local variable
+      Result = 0   #local variable
       Result = No1 + No2
       return Result
 
