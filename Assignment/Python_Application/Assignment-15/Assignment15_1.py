@@ -10,7 +10,7 @@ def main():
     for i in range(iSize):
         no = int( input(" "))
         data.append(no)
-
+        
     Result =list(map(Square,data))
 
     print("Input data : ", data)
