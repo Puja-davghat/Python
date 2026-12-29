@@ -2,7 +2,7 @@ Square  = lambda no : (no**2)
 
 def main():
     iSize = int(input("Enter the number of elements :"))
-    
+
     data = []
     
     print("Enter the list number :- ")
