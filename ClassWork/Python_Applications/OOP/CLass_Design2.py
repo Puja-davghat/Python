@@ -1,8 +1,17 @@
 class Demo:
     def __init__(self):
-        print("Inside Constrctor.") 
+        print("Inside Constructor.") 
 
-obj1 = Demo()
-obj2 = Demo()   
+    def __del__(self):
+         print("Inside Destructor.")
 
 
+def main():
+    print("Inside main.")
+    obj= Demo()
+    print("End of Main")
+
+
+
+if __name__ == "__main__":
+    main()
